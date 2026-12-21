@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b2d"><meta name="description" content="Global Pilgrim Bank and Trading — banking, markets and digital assets infrastructure.">
+  <title>Global Pilgrim | Bank · Trade · Mine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar"><a class="brand" href="#home"><span class="brand-mark">GP</span><span>GLOBAL <b>PILGRIM</b><small>BANK · TRADE · MINE</small></span></a>
+    <nav id="mainNav"><a href="#services">Services</a><a href="#markets">Markets</a><a href="#security">Security</a></nav>
+    <div class="top-actions"><button class="btn btn-quiet" data-open="login">Log in</button><button class="btn btn-gold" data-open="register">Open account <span>↗</span></button></div>
+  </header>
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy"><div class="eyebrow"><i></i> THE GLOBAL PILGRIM FINANCIAL ECOSYSTEM</div>
+        <h1>One platform.<br><em>Global possibilities.</em></h1>
+        <p class="hero-lede">A connected financial workspace for everyday payments, multi-currency accounts, digital assets, trading and the Pilgrim mining ecosystem.</p>
+        <div class="hero-actions"><button class="btn btn-gold btn-large" data-open="register">Get started <span>↗</span></button><button class="btn btn-outline btn-large" data-open="login">Access your account</button></div>
+        <div class="trust-row"><span><b>01</b> Banking workspace</span><span><b>02</b> Trading terminal</span><span><b>03</b> PGC ecosystem</span></div>
+      </div>
+      <div class="hero-visual"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-globe"><div class="globe-grid"></div><div class="globe-core">GP<span>✦</span></div></div>
+        <div class="float-card float-top"><span class="float-icon">↗</span><span><small>GLOBAL ACCESS</small><b>Bank · Trade · Mine</b></span></div>
+        <div class="float-card float-bottom"><span class="status-dot"></span><span><small>PLATFORM STATUS</small><b>Infrastructure ready</b></span></div>
+      </div>
+    </section>
+    <section class="ticker" id="markets"><div class="ticker-inner"><span>GLOBAL MARKETS</span><b>NGN / USD</b><b>EUR / USD</b><b>GBP / USD</b><b>BTC / USD</b><b>ETH / USD</b><b>PGC / NGN</b><small>Live quotes appear when a licensed market-data provider is configured.</small></div></section>
+    <section class="section wrap" id="services"><div class="section-heading"><div><div class="eyebrow">THE ECOSYSTEM</div><h2>Built around your<br><em>financial journey.</em></h2></div><p>Banking, trading and mining modules share one secure identity, while each financial movement is recorded in an auditable ledger.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">▤</div><span class="card-index">01 / BANKING</span><h3>Global Pilgrim Bank</h3><p>Customer profiles, account services, deposits, withdrawals, transfers, statements, support and administration.</p><a href="#account" data-open="register">Explore banking <b>↗</b></a></article>
+        <article class="service-card featured"><div class="service-icon">⌁</div><span class="card-index">02 / MARKETS</span><h3>Global Pilgrim Trading</h3><p>Market data, currency conversion, trading workflows, order management and multi-asset portfolio views.</p><a href="#account" data-open="register">Explore trading <b>↗</b></a></article>
+        <article class="service-card"><div class="service-icon">⛏</div><span class="card-index">03 / BLOCKCHAIN</span><h3>Global Pilgrim Mining</h3><p>PGC network tools, mining and staking records, validator operations and blockchain transaction monitoring.</p><a href="#account" data-open="register">Explore mining <b>↗</b></a></article>
+      </div>
+    </section>
+    <section class="security-band" id="security"><div class="wrap security-inner"><div><div class="eyebrow">TRUST BY DESIGN</div><h2>Every movement.<br><em>Accounted for.</em></h2></div><div class="security-points"><div><b>01</b><span><strong>Double-entry ledger</strong><small>Balanced debit and credit postings. Posted entries are immutable.</small></span></div><div><b>02</b><span><strong>Verified settlement</strong><small>No customer credit from an unverified payment notification.</small></span></div><div><b>03</b><span><strong>Access controls</strong><small>Role separation, private credentials and auditable administration.</small></span></div></div></div></section>
+    <section class="cta wrap" id="account"><div><div class="eyebrow">YOUR NEXT CHAPTER</div><h2>Move with purpose.<br><em>Build without borders.</em></h2></div><button class="btn btn-gold btn-large" data-open="register">Create your account <span>↗</span></button></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">GP</span><span>GLOBAL <b>PILGRIM</b><small>BANK · TRADE · MINE</small></span></a><p>© <span id="year"></span> Global Pilgrim. Platform software subject to applicable licensing and partner availability.</p><span class="owner">FOUNDED BY OLAWALE ABDUL-GANIYU</span></footer>
+
+  <div class="modal-backdrop" id="authModal" aria-hidden="true"><section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="closeModal" aria-label="Close">×</button><div class="auth-brand"><span class="brand-mark">GP</span><span>GLOBAL PILGRIM</span></div><div class="login-photo-slot" aria-label="Founder or brand photo placeholder"><span>GP</span><small>LOGIN PHOTO</small></div><div class="eyebrow" id="modalEyebrow">WELCOME</div><h2 id="modalTitle">Welcome back.</h2><p class="modal-sub" id="modalSub">Sign in to your secure account workspace.</p>
+    <form id="loginForm" class="auth-form"><label>Email address<input type="email" id="loginEmail" autocomplete="email" required placeholder="you@example.com"></label><label>Password<input type="password" id="loginPassword" autocomplete="current-password" required minlength="8" placeholder="Your password"></label><button class="text-link" type="button" id="forgotBtn">Forgot password?</button><button class="btn btn-gold btn-block" type="submit">Log in securely <span>↗</span></button><p class="form-switch">New to Global Pilgrim? <button type="button" data-switch="register">Create an account</button></p></form>
+    <form id="registerForm" class="auth-form hidden"><label>Full name<input id="regName" autocomplete="name" required maxlength="100" placeholder="Full legal name"></label><label>Email address<input type="email" id="regEmail" autocomplete="email" required placeholder="you@example.com"></label><label>Create password<input type="password" id="regPassword" autocomplete="new-password" required minlength="12" placeholder="At least 12 characters"></label><label class="checkline"><input type="checkbox" id="regTerms" required> I agree to the terms and privacy notice.</label><button class="btn btn-gold btn-block" type="submit">Create customer profile <span>↗</span></button><p class="form-switch">Already registered? <button type="button" data-switch="login">Log in</button></p></form>
+    <form id="resetForm" class="auth-form hidden"><label>Email address<input type="email" id="resetEmail" required placeholder="you@example.com"></label><button class="btn btn-gold btn-block" type="submit">Send password reset email</button><p class="form-switch"><button type="button" data-switch="login">Back to login</button></p></form>
+    <div class="auth-message" id="authMessage" role="status"></div><small class="secure-note">Protected access · Never share your password or one-time codes.</small></section></div>
+
+  <section id="dashboard" class="dashboard hidden"><header class="dash-top"><a class="brand" href="#dashboardHome"><span class="brand-mark">GP</span><span>GLOBAL <b>PILGRIM</b><small>SECURE WORKSPACE</small></span></a><div class="dash-user"><span id="userLabel">Customer</span><button class="btn btn-quiet" id="logoutBtn">Sign out</button></div></header><div class="dash-layout"><aside class="sidebar"><div class="side-caption">WORKSPACE</div><button class="side-link active" data-view="overview">◫ <span>Overview</span></button><button class="side-link" data-view="accounts">▤ <span>My accounts</span></button><button class="side-link" data-view="payments">⇄ <span>Payments</span></button><button class="side-link" data-view="trading">⌁ <span>Trading terminal</span></button><button class="side-link" data-view="robot">◉ <span>Auto-trading robot</span></button><button class="side-link" data-view="mining">⛏ <span>PGC mining</span></button><button class="side-link" data-view="command">⌘ <span>Security & communications</span></button><button class="side-link" data-view="support">✉ <span>Messages & support</span></button><div class="side-caption side-admin hidden" id="adminCaption">ADMINISTRATION</div><button class="side-link side-admin hidden" data-view="admin" id="adminNav">▦ <span>Admin console</span></button><div class="sidebar-bottom"><small>GLOBAL PILGRIM</small><span>Secure financial workspace</span></div></aside>
+    <div class="dash-main"><div class="dash-heading"><div><div class="eyebrow">CUSTOMER PORTAL</div><h1 id="viewTitle">Account overview</h1><p id="viewSubtitle">Your financial workspace at a glance.</p></div><span class="kyc-pill" id="kycStatus">KYC: NOT SUBMITTED</span></div><div id="viewContent"></div></div></div></section>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="/app.js"></script>
+</body></html>

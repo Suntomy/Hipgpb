@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "server.js", "use": "@vercel/node" },
+    { "src": "api/opay/*.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/opay/create", "dest": "/api/opay/create.js" },
+    { "src": "/api/opay/webhook", "dest": "/api/opay/webhook.js" },
+    { "src": "/(.*)", "dest": "/server.js" }
+  ]
+}
